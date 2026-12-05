@@ -1,0 +1,202 @@
+National Institute of Technology Karnataka, Surathkal
+Academic & Hostel Rulebook (B.Tech. Programme - Learning Edition)
+
+Section 1: About the Institute and this Rulebook
+
+1.1 The Institute
+The National Institute of Technology Karnataka, Surathkal (NITK) is an Institution of National Importance located at Srinivasnagar, Mangalore, Karnataka - 575025. Its motto is "Work is Worship". The Institute's vision is to help students grow into good human beings, responsible citizens and competent professionals.
+
+1.2 Departments
+B.Tech. programmes are hosted by these departments (department code in brackets): Chemical Engineering (CH), Civil Engineering (CV), Computer Science and Engineering (CS), Electrical and Electronics Engineering (EE), Electronics and Communication Engineering (EC), Information Technology (IT, which also hosts Artificial Intelligence), Mathematical and Computational Sciences (MA, which hosts Computational and Data Science), Mechanical Engineering (ME), Metallurgical and Materials Engineering (MT) and Mining Engineering (MI). Other teaching departments are Water Resources and Ocean Engineering (WO), Physics (PH), Chemistry (CY) and the School of Management (SM).
+
+1.3 Important Authorities
+The Dean (Academic) looks after academic matters, the calendar and approvals such as course withdrawal. The Dean (Students Welfare) looks after student welfare and discipline outside classrooms and hostels. The Head of the Department (HOD) handles departmental matters such as make-up examination requests. The Chief Warden looks after the hostels. The Faculty Advisor is a teacher appointed for each admission batch to guide students on courses and academic matters throughout their study. The Departmental Undergraduate Committee (DUGC) manages the B.Tech. courses of a department.
+
+1.4 Medium and Binding Nature
+The medium of instruction and evaluation is English. These regulations are approved by the Senate and are binding on all students. They may be revised by the Senate from time to time. Disputes about the regulations are addressed to the Senate, whose decision is final.
+
+Section 2: Academic Calendar and Registration
+
+2.1 Duration of the B.Tech. Programme
+The normal duration of the B.Tech. degree is eight semesters. The maximum time allowed to meet all degree requirements is eight years from the date of first registration.
+
+2.2 Semesters
+Each academic year has two semesters of 20 weeks each, including evaluation and grade finalisation. A semester must have at least 70 teaching days. The Odd Semester typically runs from mid-July to November, and the Even Semester from January to mid-May. A Summer Session may also be scheduled. The Academic Calendar (registration dates, mid-semester examination, end-semester examination, vacations) is prepared by the Dean (Academic), approved by the Senate, and announced at least two weeks before the closing date of the previous semester.
+If a teaching day is lost because of a holiday or suspended classes, the lost classes are made up on a suitable Saturday, following the timetable of the day that was lost.
+
+2.3 Course Registration
+Every student must register for the approved courses with the DUGC of the parent department at the start of each semester, after consulting the Faculty Advisor, on the days given in the Academic Calendar. Students who miss the registration day may do late registration up to the last date notified in the calendar, by paying a late fee. Registration in absentia (through a representative) is allowed only in exceptional cases with the approval of the Dean (Academic).
+A full-time B.Tech. student must register for at least 12 credits and at most 30 credits in a semester. The Dean (Academic) can relax this limit only in extremely exceptional cases, on the recommendation of the DUGC. In a Summer Session the maximum is 16 credits. Only first-year and final-year courses may be offered in the summer session.
+
+2.4 Pre-Registration for Electives
+Pre-registration is mandatory for students of the second and higher semesters. Departments announce the list of courses for the next semester at least four weeks before the last day of classes, and students must complete pre-registration for electives at least two weeks before the last day of classes.
+
+2.5 Conditions to Register for the Next Semester
+A student is permitted to register for the next semester only if all four conditions are met: (a) the academic requirements to continue without termination are satisfied; (b) all Institute, Hostel and Library dues and fines of earlier semesters are cleared; (c) all required advance payments for the current semester are paid; and (d) the student has not been debarred from registering by the Institute.
+
+2.6 Course Credits and Numbering
+Credits depend on the Lecture-Tutorial-Practical (L-T-P) schedule. One hour per week of lecture or tutorial gives one credit. For practicals, a 3-hour session per week gives two credits, or a 2-hour session per week gives one credit. For example, a theory course with L-T-P of 3-1-0 carries 4 credits, and a lab course with L-T-P of 0-0-3 carries 2 credits. A course code has a department code and three digits. Courses numbered 100 to 499 are for undergraduate students, and 600 to 999 for postgraduate and research students.
+
+2.7 Prerequisites
+Some courses need earlier courses to have been completed. These prerequisites are not listed in the general regulations. They are specified clearly by the DUGC of the department in the curriculum of each programme. A student should check the prerequisites for a course in the department's curriculum and consult the Faculty Advisor before registering.
+
+Section 3: Evaluation, Grading and Results
+
+3.1 Relative Letter Grading
+Performance is assessed through letter grades awarded on the basis of the class performance distribution (relative grading), not through a fixed conversion from percentage marks to grade points. Double-letter grades show the level of achievement on a 0 to 10 scale.
+Letter grades and grade points:
+- AA: 10 (Outstanding achievement relative to the class)
+- AB: 9
+- BB: 8
+- BC: 7
+- CC: 6
+- CD: 5
+- DD: 4 (Marginal performance; the minimum passing grade)
+- FF: 0 (Fail due to poor performance)
+- FA: 0 (Fail due to attendance shortage, below 75 percent)
+Special grades: I means incomplete (absence in the end-semester examination), U means audited course, W means withdrawal from a course, S means satisfactory and N means unsatisfactory (both used for Mandatory Learning Courses). Grade points are not given for I, U, W, S and N.
+
+3.2 Weightage of Components
+In a normal theory course, the grade is based on quizzes, tutorials and assignments, one mid-semester examination and one end-semester examination. The usual weightage is 40 to 50 percent for the end-semester examination (3 to 4 hours), 20 to 25 percent for the mid-semester examination (1 to 1.5 hours) and 25 to 40 percent for continuous evaluation. Any other distribution needs approval of the DUGC. Practical (0-0-P) courses are graded on a continuous evaluation scheme approved by the DUGC. The course instructor must announce the evaluation plan within the first week of the semester.
+
+3.3 Cutoff Guideline
+The Course Instructor decides the cutoff marks using class statistics such as the mean and standard deviation. As a general Senate guideline, the minimum cutoff for AA is 70 percent and for DD is 20 percent. A teacher who gives AA below 70 percent, or DD below 20 percent, must justify it to the DUGC.
+
+3.4 FF and FA Grades
+A student with FF in a course may be allowed to appear in a make-up end-semester examination. If the student passes it, only the minimum passing grade DD is awarded; otherwise FF remains. Only regular registrants of the course in that semester can take the make-up examination. A student who still has FF must re-register for the course when it is next offered. A student with FA must re-register for the course until a passing grade is obtained. For an elective course with FF or FA, the student may repeat it or take a different elective. Failing grades stay on the grade card permanently, except an FF converted to DD in a make-up examination held before the next semester starts.
+
+3.5 SGPA and CGPA
+Performance is shown by the Semester Grade Point Average (SGPA) and the Cumulative Grade Point Average (CGPA). Both are credit-weighted averages of grade points, and they include the FF and FA grades. When a student re-takes a failed course, the failed credits are not counted again in the CGPA denominator. There is no official conversion between CGPA and percentage, but a CGPA of 6.0 or above can be treated as equal to First Class, and a CGPA from 5.0 up to below 6.0 as Second Class. Notionally, CGPA multiplied by 10 gives a percentage.
+
+3.6 Display of Grades and Appeal for Review
+Final grades are displayed for at least one working day, during which a student can approach the course instructor for clarification. A student unhappy with a grade must first approach the Course Instructor, then the DUGC, and only if the matter is still not solved, appeal to the Departmental Academic Appeals Board (DAAB) before the date given in the Academic Calendar. The appeal fee is decided by the Senate and is refunded if the appeal is upheld.
+
+Section 4: Attendance, Leave and Absence
+
+4.1 Minimum Attendance
+All students must attend every lecture, tutorial and practical class. The minimum attendance required is 75 percent of the classes actually conducted in a course, with lectures, tutorials and practicals taken together as applicable. A student with less than 75 percent attendance in a course is not allowed to appear in the end-semester examination of that course, whatever the academic performance and whatever the reason for absence, and is awarded the FA grade.
+
+4.2 Attendance for Approved Activities
+Approved leave, for example representing the Institute in sports and games, placement activities, NCC or NSS activities, is covered inside the 75 percent requirement. A maximum of seven days of attendance in a semester may be granted to students absent for approved curricular and extracurricular activities, after due approval from the Institute.
+
+4.3 Finalising Attendance
+The course instructor finalises the attendance three calendar days before the last day of classes of the semester and displays it prominently in the department. The instructor also reports it in writing to the HOD, and must show the attendance record to a student on request. Instructors report cases of low attendance and very poor performance to the HOD every month.
+
+4.4 Leave of Absence
+If the leave is for more than two days and less than two weeks, the student must apply in advance to the HOD, with the recommendation of the Faculty Advisor, stating the reasons and attaching supporting documents. If the leave is for two weeks or more, the application goes in advance to the Dean (Academic) through the Faculty Advisor and the HOD. The Dean (Academic) may grant the leave or ask the student to withdraw from the course for that semester because of the long absence. Before going on leave, the student must inform the Course Instructors, the Dean (Students Welfare) and the Chief Warden of the hostel.
+The Student's Leave Application is Form F0.4. The student states the period of absence and the nature of leave (casual leave, medical leave, or special permission for sports, cultural meets or conferences). The Chairman of the DUGC can approve leave of up to 14 days. If the leave is for more than 14 days, the application is forwarded to the Dean (Academic) for approval.
+
+4.5 Absence in the Mid-Semester Examination
+A student who misses the mid-semester examination because of illness or other contingencies can request a make-up examination within two weeks after the mid-semester examination. The request is given to the HOD with necessary supporting documents and certificates from authorised persons. The HOD considers the request on merit, after consulting the course instructor, and may permit a make-up mid-semester examination.
+
+4.6 Absence in the End-Semester Examination
+A student who misses the end-semester examination on medical grounds or in other special circumstances can apply for the I (Incomplete) grade in that course, with supporting documents and certificates from authorised persons, to the HOD. The HOD may permit a make-up end-semester examination, possibly along with the students who got FF. The student must complete all course requirements within the period given in the Academic Calendar, which can be extended till the first week of the next semester under special circumstances. The I grade is then converted to a regular letter grade, with a penalty of one grade point, meaning the grade immediately below the one the student would have otherwise received. If the student does not apply for the I grade, a letter grade is given based on the in-semester performance.
+
+Section 5: Add, Drop, Audit and Withdrawal
+
+5.1 Add, Drop and Credit-Audit Options
+ADD: a student can add courses till the late registration date in the Academic Calendar.
+DROP: on the recommendation of the teaching department and the parent department, a student can drop courses until two weeks after classes commence.
+cU option: a student can register for a course as audit, or convert a course between credit and audit, with the consent of the Faculty Advisor and Course Instructor, until two weeks after classes commence. Core courses cannot be audited.
+
+5.2 Withdrawal from a Course (W grade)
+After the drop date, a student can withdraw from a course only in extremely exceptional circumstances, such as medical emergencies, family tragedies or other unavoidable situations. The student submits Form F1.3 (Course Withdrawal Form) with an explanation. The request is routed through the Faculty Advisor, the Course Instructor and the DUGC, and is approved by the Dean (Academic). Withdrawal is not allowed after grades for the semester are finalised. The W grade stays permanently on the grade card.
+
+5.3 Re-registration After FF or FA
+A student who must repeat a course because of an FF or FA grade, or because of a branch change, applies using Form F1.2 (Course Re-Registration Form) before the last date of course registration. The form is routed through the Faculty Advisor and the HOD, and approved by the Associate Dean (Academics). For a failed summer-session course, Form F1.7 (Summer Session Course Re-Registration Form) is used. For an elective with FF, a different elective can be taken in lieu, using the In Lieu Elective Course Registration Form.
+
+5.4 Other Forms
+Form F1.4 is for discontinuing the Honors programme, and Form F1.5 is for discontinuing a Minor programme. Both must be submitted before the drop date of course registration. Form F1.6 is the approval form for registering a MOOC course as an elective.
+
+5.5 Credit Transfer
+B.Tech. students with a CGPA of 7.5 or above can credit courses approved by the DUGC, from other institutions with which NITK has an MOU, during the third and fourth year and summer breaks. At most 20 credits can be transferred. Transferred credits count towards the credit requirement of the degree but are not used for SGPA or CGPA.
+
+5.6 Temporary and Permanent Withdrawal from the Programme
+A student may be permitted temporary withdrawal for one semester or more because of prolonged illness or a grave family calamity, with the parent's or guardian's endorsement and with no dues outstanding. Normally only one such withdrawal is allowed, and it is not counted in the duration of study. For permanent withdrawal, after the closing date of admission, all dues must be cleared and the fees already paid are not refunded. The decision of the Director on withdrawal is final.
+
+Section 6: Programme Structure, Degree and Branch Change
+
+6.1 Credit Requirement for the Degree
+The B.Tech. degree needs a minimum of 160 to 170 earned credits, depending on the programme, along with satisfactory completion of all Mandatory Learning Courses. The course package normally has Foundation Courses (38 to 50 credits), Programme Core Courses (at least 60 credits), Electives (at least 20 credits), Projects (4 to 6 credits) and Mandatory Learning Courses (16 credits).
+
+6.2 Mandatory Learning Courses
+These carry S or N grades and are not included in SGPA or CGPA: Environmental Studies (1 credit), Professional Ethics and Human Values (1 credit), Introduction to Design Thinking (2 credits), Seminar (1 credit), Practical Training (1 credit, registered in the seventh semester) and Liberal Arts / Co-curricular / Extra-curricular activities (10 credits, registered in the seventh semester). In the Liberal Arts category, activities such as club work, NSS, sports, NCC or Yoga, and certified language or fine arts courses earn credits, with category-wise maximum limits.
+
+6.3 Electives, MOOCs and Projects
+Students may take certified MOOC courses (NPTEL, SWAYAM and similar) for up to 8 credits of their elective requirement, with DUGC approval. MOOC credits do not count in SGPA or CGPA. The Major Project is a course of 4 to 6 credits, normally done in the seventh and eighth semesters.
+
+6.4 Minor, Honors and Focus Area
+- Minor: 15 to 20 extra credits. Eligible if cleared all first and second semester courses in the first attempt, with CGPA of 7 or above and GPA of 7.0 or above in the common first-year courses. Opted in the third semester; courses from the third to eighth semester.
+- Honors: 15 to 20 extra credits (PG-level courses). Eligible if cleared first to fourth semester courses in the first attempt with a CGPA of 8.0 or above at the end of the fourth semester. Opted after the fourth semester. A GPA of 6.0 or above in the Honors courses is needed to get it mentioned in the degree.
+- Focus Area: 15 to 20 extra credits. Same eligibility as Minor. Mentioned in the grade card only, not in the degree certificate.
+
+6.5 Termination from the Programme
+A student must leave the Institute without a degree if the minimum credits are not earned by the end of each year: 15 credits by the end of the first year, 40 by the end of the second year, 60 by the end of the third year and 80 by the end of the fourth year. Temporary withdrawal is not counted for this. A student is also terminated if absent for more than six weeks at a stretch in a semester without sanctioned leave, or on disciplinary action recommended by the Senate.
+
+6.6 Change of Branch
+A student admitted through JEE (Main) or DASA may be allowed to change branch after the first two semesters, if the student completed all credits of the first two semesters in the first attempt and has an SGPA of at least 8.00 (7.00 for SC and ST students) in both the first and second semesters. The application is submitted on the prescribed form before the last working day of the second semester. Branch change is strictly by merit, based on the GPA of all common courses at the end of the second semester, and only against vacancies. The branch the student leaves must not fall below 75 percent of its sanctioned intake.
+
+6.7 Eligibility for the Degree
+A student is eligible for the degree after fulfilling the degree requirements, with no dues to the Institute, department, hostel, library or other centres, and with no disciplinary action pending. The Senate approves, and degrees are awarded at the Convocation, in person or in absentia.
+
+Section 7: First-Year Courses and Conduct
+
+7.1 Courses Common to All First-Year B.Tech. Students
+Students follow either the Physics cycle or the Chemistry cycle in the first two semesters. The common courses are:
+- MA110 Engineering Mathematics - I (3-0-0, 3 credits)
+- MA111 Engineering Mathematics - II (3-0-0, 3 credits)
+- PH110 Physics (3-1-0, 4 credits)
+- PH111 Physics Laboratory (0-0-2, 1 credit)
+- CY110 Chemistry (3-0-0, 3 credits)
+- CY111 Chemistry Laboratory (0-0-3, 2 credits)
+- WO110 Engineering Mechanics (3-0-0, 3 credits)
+- ME111 Engineering Graphics (1-0-3, 3 credits)
+- SM110 Professional Communication (3-0-0, 3 credits)
+- CV110 Environmental Studies (Mandatory Learning Course, 1-0-0, 1 credit)
+- SM111 Professional Ethics and Human Values (Mandatory Learning Course, 1-0-0, 1 credit)
+- ME100 Introduction to Design Thinking (Mandatory Learning Course, 2-0-0, 2 credits)
+
+Programming is taught in two sets. Set 1 (for Computer Science, Artificial Intelligence, Information Technology and Electronics and Communication branches) has CS110 C Programming (3 credits) and CS111 C Programming Lab (2 credits). Set 2 (for Electrical, Mechanical, Civil, Mining, Metallurgy and Chemical branches) has CS100 Python Programming (3 credits) and CS101 Python Programming Lab (2 credits). The Computer Science programme also has CS112 Discrete Mathematical Structures (3-1-0, 4 credits) and MA208 Probability Theory and Applications (3-0-0, 3 credits) among its early core courses.
+
+7.2 Code of Conduct
+Students must behave, inside and outside the campus, in a manner that suits students of an Institution of National Importance. Ragging in any form is banned and is a criminal offence as per the order of the Supreme Court of India, and it is severely punished. The following are gross violations of the code of conduct: ragging; lack of courtesy and decorum or indecent behaviour; wilful damage or stealing of property of the Institute, hostel, fellow students or citizens; possession, consumption or distribution of alcohol, narcotics or hallucinogenic drugs; mutilation or unauthorised possession of library books; noisy and unseemly behaviour that disturbs fellow students; hacking of computer systems or any cyber crime; and plagiarism of any kind.
+
+7.3 Punishments and Authorities
+Depending on the seriousness of the offence, the punishment can be a reprimand, a fine, expulsion from the hostel, debarring from an examination, withdrawal of certain facilities, rustication for a specified period, expulsion from the Institute, or handing the case to the police or the courts. For an offence committed in a hostel, in a department or classroom, or elsewhere, the Chief Warden, the Head of the Department and the Dean (Students Welfare) respectively can reprimand or impose a fine. Cases of unfair means or malpractice in an examination are reported to the Dean (Academic). All serious offences are reported to the Director. The Institute Level Standing Disciplinary Action Committee investigates serious cases and recommends the disciplinary action.
+
+Section 8: Residence and Hostel Rules
+
+8.1 Residential Campus
+NITK is a wholly residential institute, and all full-time students are required to live in the hostels. In special circumstances, the Dean (Students Welfare) can permit a student to stay with a parent or guardian in the campus or within a reasonable distance of the Institute. All hostel residents must follow the rules set by the Board of NITKS Hostels Management. Hostel matters are looked after by the Prof. in-charge of Hostels and the Chief Warden.
+
+8.2 Hostels and Messes for First-Year Undergraduates
+As per the hostel admission guidelines for 2024-25, first-year UG boys are accommodated in Karavali (Block 1), Aravali (Block 2) and Sahyadri (Block 7). The Karavali and Aravali messes are non-vegetarian and the Sahyadri mess is vegetarian, so first-year UG boys who prefer vegetarian food must choose their room and mess in Sahyadri (Block 7). First-year UG girls stay in Yamuna (GH III), and the girls' hostel block mess has a vegetarian mess on the ground floor and a non-vegetarian mess on the first floor. Room and mess booking is done at the hostel help desk. The documents needed for hostel allotment are the admission letter, the Institute fee receipt and the hostel fee receipt.
+
+8.3 Electrical Equipment in Rooms
+Electrical devices of less than 100 W, such as a laptop, mobile phone, charger and table lamp, are allowed in hostel rooms. Devices above 100 W, such as irons, electric kettles and heaters, are not allowed.
+
+8.4 Parents and Visitors
+At the time of admission, only one parent or guardian is allowed to enter the hostel room with the student, and may stay in the room for one hour to help set it up. Male parents or guardians are not allowed to enter girls' hostels, and female parents or guardians are not allowed to enter boys' hostels.
+
+8.5 Items to Bring
+Students are advised to bring bedding (mattress, bedsheets, pillows), toiletries, daily and formal clothing, stationery, an umbrella or raincoat, a water bottle, a mosquito net, and a lock with duplicate keys.
+
+8.6 Hostel Entry Time (illustrative)
+Illustrative rule for this assignment: students must be inside their hostel before 9:00 PM every day. A student who needs to be out later must take permission in advance from the Warden and inform the Warden's office. Late entry without permission may lead to a written warning, and repeated late entry may be reported to the parents. The entry time can be changed by the Hostel authorities through notices, so students must read the latest hostel notice.
+
+8.7 Hostel Dues
+All hostel dues, including fines, must be cleared before a student registers for the next semester. In each semester the dues to the hostel must be cleared before the keys of the hostel room are handed over.
+
+Section 9: Quick Reference - Forms
+
+Forms used for the main academic requests (from the Forms & Formats booklet of the UG Curriculum):
+- Form F0.4: Student's Leave Application — Casual leave, medical leave, or special permission for sports, cultural meets or conferences. Approving authority: Chairman DUGC up to 14 days; Dean (Academic) for more than 14 days.
+- Form F1.2: FF / FA / Branch Change Course Re-Registration Form — Re-registering for a failed (FF or FA) course or a course due to branch change. Approving authority: Associate Dean (Academics).
+- Form F1.3: Course Withdrawal Form — Withdrawing from a course after the drop date in exceptional circumstances; W grade is recorded. Approving authority: Dean (Academic).
+- Form F1.4: Discontinuing Honors Form — Leaving the Honors programme. Approving authority: Dean (Academic).
+- Form F1.5: Discontinuing Minor Form — Leaving a Minor programme. Approving authority: Dean (Academic).
+- Form F1.6: MOOC Course Registration Form — Registering a MOOC course as an elective or liberal arts credit. Approving authority: DUGC and Dean (Academic).
+- Form F1.7: Summer Session Course Re-Registration Form — Re-registering for an FF or FA course in the summer session. Approving authority: Associate Dean (Academics).
+
+Summary of Key Numbers:
+Minimum attendance for the end-semester examination: 75 percent. Semester credit limits: 12 to 30. Summer session credit limit: 16. Drop and audit options: until two weeks after classes begin. Make-up mid-semester request: within two weeks after the examination, to the HOD. Passing grade: DD (4 grade points). Minimum credits for the degree: 160 to 170. Maximum duration for the degree: eight years. Maximum transferable credits: 20.

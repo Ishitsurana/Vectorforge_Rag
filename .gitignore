@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+CampusHelp_AI_Submission.zip
+.DS_Store
