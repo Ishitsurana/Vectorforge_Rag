@@ -6,4 +6,5 @@ huggingface-hub
 fastapi
 uvicorn
 streamlit
+streamlit-shadcn-ui
 requests
